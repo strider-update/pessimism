@@ -139,6 +139,7 @@ Integration tests can run using the following project level command(s):
 
 A bootstrap config file is used to define the initial state of the pessimism service. The file must be `json` formatted with its directive defined in the `BOOTSTRAP_PATH` env var. (e.g. `BOOTSTRAP_PATH=./genesis.json`)
 
+
 ### Example File
 
 ```json
